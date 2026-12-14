@@ -1,13 +1,13 @@
 .PHONY: install run test build
 
 install:
-	npm ci
+	npm install
 
-run:
+run: install
 	npm run dev
 
-test:
+test: install
 	npm test
 
-build:
+build: install
 	npm run build

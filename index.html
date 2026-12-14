@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<meta name='viewport' content='width=device-width, initial-scale=1' />
+<title>Hardwood Legacy</title>
+<style>
+html,body{margin:0;height:100%;background:#0e1016;color:#f2f2f2;font-family:system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
+#app{position:fixed;inset:0}
+#hud{position:fixed;inset:0;pointer-events:none}
+#score{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#000a;padding:8px 22px;border-radius:10px;font-size:24px;font-weight:700;letter-spacing:1px;text-align:center}
+#clock{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:#000a;padding:4px 14px;border-radius:8px;font-size:20px}
+#msg{position:absolute;top:30%;left:50%;transform:translateX(-50%);font-size:40px;font-weight:800;text-shadow:0 2px 8px #000;text-align:center}
+#meter{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);width:320px;height:16px;background:#222c;border-radius:8px;overflow:hidden;display:none}
+#meter .good{position:absolute;top:0;bottom:0;background:#e0c040aa}
+#meter .perfect{position:absolute;top:0;bottom:0;background:#3ddc84}
+#meter .needle{position:absolute;top:-2px;bottom:-2px;width:4px;background:#fff}
+#stam{position:absolute;bottom:20px;left:20px;width:200px;height:10px;background:#222c;border-radius:5px;overflow:hidden}
+#stamfill{height:100%;background:#4aa3ff}
+#stats{position:absolute;bottom:40px;left:20px;font-size:13px;opacity:.85;white-space:pre}
+#help{position:absolute;bottom:20px;right:20px;font-size:12px;background:#000a;padding:10px 14px;border-radius:8px;line-height:1.5;white-space:pre}
+.overlay{position:fixed;inset:0;background:#0e1016ee;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;z-index:10}
+.overlay h1{font-size:54px;margin:0;letter-spacing:2px}
+.overlay select,.overlay button{font-size:16px;padding:8px 14px;border-radius:8px;border:0}
+.overlay button{background:#ff8a2b;color:#111;font-weight:700;cursor:pointer}
+</style>
+</head>
+<body>
+<div id='app'></div>
+<script type='module' src='/src/main.ts'></script>
+</body>
+</html>
